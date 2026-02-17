@@ -138,9 +138,6 @@ public class HomePage extends TestData {
 		
 
 	}
-	@Test
-	public void () {
-	System.out.println("sewar");
-	}
+	
 
 }
